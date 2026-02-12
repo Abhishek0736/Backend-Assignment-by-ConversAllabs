@@ -49,7 +49,7 @@ The goal was to debug and fix the complete authentication flow including:
 
 ```bash
 git clone <your-repo-link>
-cd broken_auth_assignment
+cd Backend-Assignment-by-ConversAllabs
 npm install
 npm start
 ```
