@@ -1,0 +1,45 @@
+--- LOGIN COMMAND OUTPUT ---
+
+POST /auth/login
+Response:
+{
+  "loginSessionId": "xqvnnt"
+}
+
+Console:
+[OTP] Session xqvnnt generated: 537333
+
+
+--- VERIFY OTP COMMAND OUTPUT ---
+
+POST /auth/verify-otp
+Response:
+{
+  "message": "OTP verified"
+}
+
+
+--- TOKEN GENERATION OUTPUT ---
+
+POST /auth/token
+Response:
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+  "expires_in": 900
+}
+
+
+--- PROTECTED ROUTE OUTPUT ---
+
+GET /protected
+Response:
+{
+  "message": "Access granted",
+  "user": {
+    "email": "abhishek@gmail.com",
+    "sessionId": "xqvnnt",
+    "iat": 1770878872,
+    "exp": 1770879772
+  },
+  "success_flag": "FLAG-YWJoaXNoZWtAZ21haWwuY29tX0NPTVBMRVRFRF9BU1NJR05NRU5U"
+}
